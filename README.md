@@ -1,5 +1,7 @@
 # ColdGuard
 
+[![CI](https://github.com/oussamaboukenze/hospital-dashboard-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/oussamaboukenze/hospital-dashboard-backend/actions/workflows/ci.yml)
+
 Surveillance en temps réel des réfrigérateurs d'un hôpital. La plupart des vaccins se conservent entre 2 et 8 °C : ColdGuard prévient l'équipe quand un réfrigérateur sort de sa plage, ou quand il est sur le point d'en sortir.
 
 ![Suivi des alertes](docs/captures/alertes.jpg)
@@ -68,6 +70,15 @@ mosquitto_pub -t hospital/fridges/FRIDGE-001/telemetry \
 ```
 
 À 9,4 °C, une alerte `WARNING` apparaît sur le dashboard.
+
+## Tests
+
+```bash
+cd backend
+mvn verify
+```
+
+Les tests couvrent les seuils d'alerte, le calcul de tendance, le suivi des interventions et le rejet des messages MQTT invalides. Ils tournent sans MySQL ni broker, à chaque push.
 
 ## Équipe
 
