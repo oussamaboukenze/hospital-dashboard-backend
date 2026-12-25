@@ -1,6 +1,6 @@
 # ColdGuard
 
-Surveillance en temps réel des réfrigérateurs d'un hôpital. Un vaccin ou une poche de sang se conserve entre 2 et 8 °C : ColdGuard prévient l'équipe quand un réfrigérateur sort de sa plage, ou quand il est sur le point d'en sortir.
+Surveillance en temps réel des réfrigérateurs d'un hôpital. La plupart des vaccins se conservent entre 2 et 8 °C : ColdGuard prévient l'équipe quand un réfrigérateur sort de sa plage, ou quand il est sur le point d'en sortir.
 
 ![Suivi des alertes](docs/captures/alertes.jpg)
 
